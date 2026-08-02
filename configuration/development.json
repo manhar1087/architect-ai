@@ -1,0 +1,14 @@
+{
+  "server": {
+    "port": 3000,
+    "host": "localhost"
+  },
+  "cors": {
+    "origin": "http://localhost:5173",
+    "credentials": true
+  },
+  "logging": {
+    "level": "debug",
+    "format": "pretty"
+  }
+}

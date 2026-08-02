@@ -1,0 +1,26 @@
+{
+  "server": {
+    "port": 3000,
+    "host": "0.0.0.0"
+  },
+  "database": {
+    "client": "pg"
+  },
+  "auth": {
+    "jwtExpiresIn": "1d",
+    "cookieName": "architect_session"
+  },
+  "cors": {
+    "origin": "*",
+    "credentials": true
+  },
+  "logging": {
+    "level": "info",
+    "format": "json"
+  },
+  "features": {
+    "agentWorkflows": false,
+    "enterpriseGovernance": false,
+    "repositoryAnalysis": false
+  }
+}
