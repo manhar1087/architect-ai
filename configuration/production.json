@@ -1,0 +1,10 @@
+{
+  "cors": {
+    "origin": false,
+    "credentials": true
+  },
+  "logging": {
+    "level": "info",
+    "format": "json"
+  }
+}
