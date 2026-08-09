@@ -39,6 +39,15 @@ class AppShell {
     this.router.addRoute('/upload', true, () => {
       return '<div class="upload">Upload View</div>';
     });
+
+    const RequirementsView = require('./views/requirementsView');
+    this.requirementsView = new RequirementsView();
+
+    this.router.addRoute('/requirements', true, () => {
+      // In a real application, state would be managed or passed via router params
+      // For testing, we mock minimal state
+      return this.requirementsView.render({ projectId: 'mock-proj', workspaceId: 'mock-ws' });
+    });
   }
 
   renderShell(innerContentHtml) {
@@ -49,6 +58,7 @@ class AppShell {
           <a href="/workspaces">Workspaces</a>
           <a href="/settings">Settings</a>
           <a href="/upload">Upload</a>
+          <a href="/requirements">Requirements</a>
          </nav>`
       : `<nav><a href="/login">Login</a></nav>`;
 
